@@ -516,6 +516,13 @@ button { cursor: pointer; }
 .red-bg { background: rgba(228, 49, 43, 0.2); color: var(--palestine-red); border: 1px solid rgba(228, 49, 43, 0.4); }
 .green-bg { background: rgba(0, 122, 61, 0.2); color: #10B981; border: 1px solid rgba(0, 122, 61, 0.4); }
 
+.quote-highlight-card {
+    justify-content: flex-start;
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+}
+
 .quote-text {
     font-family: var(--font-serif);
     font-size: 1.05rem;
@@ -526,10 +533,25 @@ button { cursor: pointer; }
     overflow-wrap: break-word;
 }
 
+.quote-poem {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    margin-bottom: 1.25rem;
+    overflow: visible;
+}
+
+.quote-stanza {
+    margin: 0;
+}
+
 .quote-author {
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--palestine-gold);
+    margin-top: auto;
 }
 
 .highlight-title {
