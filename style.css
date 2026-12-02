@@ -451,17 +451,53 @@ button { cursor: pointer; }
     min-width: 0;
 }
 
+.announcements-highlight-card {
+    justify-content: flex-start;
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+}
+
+.announcement-card-heading {
+    margin: 0 0 1rem;
+    line-height: 1;
+}
+
+.announcement-archive-trigger {
+    margin-bottom: 0;
+    max-width: 100%;
+    cursor: pointer;
+    transition: background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.announcement-archive-trigger:hover,
+.announcement-archive-trigger:focus-visible {
+    background: rgba(234, 179, 8, 0.32);
+    border-color: var(--palestine-gold);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(234, 179, 8, 0.22);
+    outline: 2px solid var(--palestine-gold);
+    outline-offset: 2px;
+}
+
+.announcement-archive-icon {
+    font-size: 0.72rem;
+    opacity: 0.85;
+    margin-left: 0.15rem;
+}
+
 .announcement-card-content {
-    container-type: inline-size;
-    display: flow-root;
-    margin-bottom: 0.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    min-width: 0;
 }
 
 .announcement-card-media {
-    float: left;
-    width: 46%;
-    max-width: 165px;
-    margin: 0.15rem 0.75rem 0.45rem 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
 }
 
 .announcement-card-img {
@@ -488,15 +524,91 @@ button { cursor: pointer; }
 
 .announcement-read-more-link {
     width: fit-content;
+    max-width: 100%;
+    margin-top: auto;
 }
 
-@container (max-width: 255px) {
-    .announcement-card-media {
-        float: none;
-        width: 100%;
-        max-width: 100%;
-        margin: 0 0 0.75rem 0;
-    }
+.announcements-archive-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.announcement-archive-item {
+    padding: 1.25rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    min-width: 0;
+}
+
+.announcement-archive-media {
+    flex: 0 0 220px;
+    max-width: 220px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.announcement-archive-media a {
+    display: block;
+}
+
+.announcement-archive-img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.announcement-archive-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.announcement-archive-title {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.announcement-archive-title a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-decoration-color: rgba(234, 179, 8, 0.55);
+    text-underline-offset: 3px;
+    transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.announcement-archive-title a:hover,
+.announcement-archive-title a:focus-visible {
+    color: var(--palestine-gold);
+    text-decoration-color: var(--palestine-gold);
+}
+
+.announcement-archive-excerpt {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.announcement-archive-excerpt strong {
+    color: var(--text-primary);
+    font-weight: 800;
+}
+
+.announcement-archive-link {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 0.15rem;
 }
 
 .highlight-badge {
@@ -1168,5 +1280,7 @@ button { cursor: pointer; }
     .featured-action-modal-row { flex-direction: column; }
     .featured-action-contact-box { min-width: 0; width: 100%; }
     .eyleme-katil-media-paragraph { flex-direction: column; }
-    .announcement-card-media { float: none; width: 100%; max-width: 100%; margin: 0 0 0.75rem 0; }
+    .announcement-card-media { width: 100%; max-width: 100%; margin: 0; }
+    .announcement-archive-item { flex-direction: column; padding: 1rem; gap: 0.9rem; }
+    .announcement-archive-media { flex: none; width: 100%; max-width: 100%; }
 }

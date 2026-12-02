@@ -206,16 +206,22 @@
 
                     <!-- 4. Duyurular-Tanıtımlar Kutusu -->
                     <div class="highlight-card announcements-highlight-card glass-card">
-                        <h3 class="highlight-badge gold-bg"><i class="fa-solid fa-bullhorn"></i> Duyurular-Tanıtımlar</h3>
+                        <h3 class="announcement-card-heading">
+                            <button type="button" class="highlight-badge gold-bg announcement-archive-trigger" id="open-announcements-archive-btn" aria-haspopup="dialog" aria-controls="announcements-archive-modal" title="Duyurular-Tanıtımlar arşivini aç">
+                                <i class="fa-solid fa-bullhorn"></i>
+                                <span>Duyurular-Tanıtımlar</span>
+                                <i class="fa-solid fa-box-archive announcement-archive-icon" aria-hidden="true"></i>
+                            </button>
+                        </h3>
                         <div class="announcement-card-content">
                             <div class="announcement-card-media">
-                                <img src="assets/naza.png" alt="NAZA Belgeseli" class="announcement-card-img">
+                                <img src="assets/bir_apartheid_devleti_israil.jpg" alt="İşgal Altında İklim Adaleti Olmaz pankartı — Bir Apartheid Devleti: İsrail" class="announcement-card-img">
                             </div>
                             <p class="announcement-card-text">
-                                <strong>Gülayşe Koçak yazdı:</strong> NAZA belgeselini izlemeye çok çekinerek gitmiştim. Endişem meğer yersizmiş. Belgeselde Gazzeli çocukların dayanılmaz görüntüleriyle karşılaşmaktan korkuyordum. Filistin’e Özgürlük Platformu’nun (FÖP) bir üyesi olarak, Filistinlilerin acılarıyla ve acı görüntüleriyle öyle hemhâl olmuş durumdayım ki, filmi ne kadar merak etsem de içimde güçlü bir direnç hissediyordum.
+                                <strong>Nimet Yallıaltın yazdı:</strong> Bu kurumsallaşmış ırk ayrımcılığı sistemi- apartheid, her ne kadar Güney Afrika Cumhuriyeti’ne özgü bir olgu olarak ortaya çıkmış olsa da, bugün Uluslararası Ceza Hukukuna göre her toplum için kapsayıcı, evrensel bir suç niteliğinde. Tıpkı, uluslararası sözleşmelerle tanımlanması yaklaşık aynı dönemlere tekabül eden ‘soykırım’ kavramında olduğu gibi ‘apartheid’ kavramı da; ilk örneği bağlamından ayrı ele alınması gereken bir kavram. Günümüzde bu suçları, karakteristik kaynaklarıyla ilişkilendirmenin doğru bir yaklaşım olmadığına vurgu yapan Taner Akçam şöyle demektedir.
                             </p>
                         </div>
-                        <a href="https://medyascope.tv/2026/10/27/naza-filminin-ardindan-gulayse-kocak-yazdi/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary announcement-read-more-link" style="margin-top: 0.8rem;">
+                        <a href="https://www.enternasyonalsosyalizm.org/bir-apartheid-devleti-israil.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary announcement-read-more-link">
                             Yazının tamamını oku →
                         </a>
                     </div>
@@ -2088,6 +2094,70 @@
                 </button>
             </div>
             <div class="fop-actions-modal-body eyleme-katil-modal-body"></div>
+        </div>
+    </dialog>
+
+    <!-- MODAL 12: Duyurular-Tanıtımlar Arşivi Modal -->
+    <dialog class="custom-modal fop-actions-modal" id="announcements-archive-modal" aria-labelledby="announcements-archive-title">
+        <div class="modal-content glass-panel fop-actions-modal-content">
+            <div class="fop-actions-modal-topbar">
+                <span class="section-tag gold-tag" style="margin-bottom: 0; display: inline-flex; align-items: center; gap: 0.4rem;">
+                    <i class="fa-solid fa-bullhorn"></i> DUYURULAR-TANITIMLAR ARŞİVİ
+                </span>
+                <button type="button" class="modal-close fop-actions-close-btn" id="close-announcements-archive-modal" aria-label="Kapat">
+                    <i class="fa-solid fa-xmark"></i> Kapat
+                </button>
+            </div>
+            <div class="fop-actions-modal-body">
+                <div class="modal-header" style="margin-bottom: 1.25rem;">
+                    <h3 class="modal-title" id="announcements-archive-title" style="font-size: 1.4rem; margin-bottom: 0.35rem;">
+                        Duyurular-Tanıtımlar Arşivi
+                    </h3>
+                    <p class="modal-subtitle" style="color: var(--text-secondary); margin: 0;">
+                        Yayınlanan tüm tanıtım ve duyuru yazılarına buradan ulaşabilirsiniz.
+                    </p>
+                </div>
+
+                <div id="announcements-archive-list" class="announcements-archive-list">
+                    <article class="glass-card announcement-archive-item">
+                        <div class="announcement-archive-media">
+                            <a href="https://www.enternasyonalsosyalizm.org/bir-apartheid-devleti-israil.html" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/bir_apartheid_devleti_israil.jpg" alt="İşgal Altında İklim Adaleti Olmaz pankartı — Bir Apartheid Devleti: İsrail" class="announcement-archive-img">
+                            </a>
+                        </div>
+                        <div class="announcement-archive-body">
+                            <h4 class="announcement-archive-title">
+                                <a href="https://www.enternasyonalsosyalizm.org/bir-apartheid-devleti-israil.html" target="_blank" rel="noopener noreferrer">Bir Apartheid Devleti: İsrail — Nimet Yallıaltın</a>
+                            </h4>
+                            <p class="announcement-archive-excerpt">
+                                <strong>Nimet Yallıaltın yazdı:</strong> Bu kurumsallaşmış ırk ayrımcılığı sistemi- apartheid, her ne kadar Güney Afrika Cumhuriyeti’ne özgü bir olgu olarak ortaya çıkmış olsa da, bugün Uluslararası Ceza Hukukuna göre her toplum için kapsayıcı, evrensel bir suç niteliğinde. Tıpkı, uluslararası sözleşmelerle tanımlanması yaklaşık aynı dönemlere tekabül eden ‘soykırım’ kavramında olduğu gibi ‘apartheid’ kavramı da; ilk örneği bağlamından ayrı ele alınması gereken bir kavram. Günümüzde bu suçları, karakteristik kaynaklarıyla ilişkilendirmenin doğru bir yaklaşım olmadığına vurgu yapan Taner Akçam şöyle demektedir.
+                            </p>
+                            <a href="https://www.enternasyonalsosyalizm.org/bir-apartheid-devleti-israil.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary announcement-archive-link">
+                                Yazının tamamını oku →
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="glass-card announcement-archive-item">
+                        <div class="announcement-archive-media">
+                            <a href="https://medyascope.tv/2026/10/27/naza-filminin-ardindan-gulayse-kocak-yazdi/" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/naza.png" alt="NAZA Belgeseli" class="announcement-archive-img">
+                            </a>
+                        </div>
+                        <div class="announcement-archive-body">
+                            <h4 class="announcement-archive-title">
+                                <a href="https://medyascope.tv/2026/10/27/naza-filminin-ardindan-gulayse-kocak-yazdi/" target="_blank" rel="noopener noreferrer">NAZA filminin ardından — Gülayşe Koçak</a>
+                            </h4>
+                            <p class="announcement-archive-excerpt">
+                                <strong>Gülayşe Koçak yazdı:</strong> NAZA belgeselini izlemeye çok çekinerek gitmiştim. Endişem meğer yersizmiş. Belgeselde Gazzeli çocukların dayanılmaz görüntüleriyle karşılaşmaktan korkuyordum. Filistin’e Özgürlük Platformu’nun (FÖP) bir üyesi olarak, Filistinlilerin acılarıyla ve acı görüntüleriyle öyle hemhâl olmuş durumdayım ki, filmi ne kadar merak etsem de içimde güçlü bir direnç hissediyordum.
+                            </p>
+                            <a href="https://medyascope.tv/2026/10/27/naza-filminin-ardindan-gulayse-kocak-yazdi/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary announcement-archive-link">
+                                Yazının tamamını oku →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </div>
     </dialog>
 

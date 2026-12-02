@@ -523,6 +523,92 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target === eylemeKatilModal) eylemeKatilModal.close();
     });
 
+    /* --------------------------------------------------------------------------
+       20. Duyurular-Tanıtımlar Archive Modal Controls
+       -------------------------------------------------------------------------- */
+    // DUYURULAR-TANITIMLAR ARŞİV LİSTESİ:
+    // Yeni bir yazı eklendiğinde eski kayıtları silmeden listenin en başına ekleyin.
+    const announcementsArchiveItems = [
+        {
+            title: "Bir Apartheid Devleti: İsrail — Nimet Yallıaltın",
+            url: "https://www.enternasyonalsosyalizm.org/bir-apartheid-devleti-israil.html",
+            image: "assets/bir_apartheid_devleti_israil.jpg",
+            imageAlt: "İşgal Altında İklim Adaleti Olmaz pankartı — Bir Apartheid Devleti: İsrail",
+            lead: "Nimet Yallıaltın yazdı:",
+            excerpt: "Bu kurumsallaşmış ırk ayrımcılığı sistemi- apartheid, her ne kadar Güney Afrika Cumhuriyeti’ne özgü bir olgu olarak ortaya çıkmış olsa da, bugün Uluslararası Ceza Hukukuna göre her toplum için kapsayıcı, evrensel bir suç niteliğinde. Tıpkı, uluslararası sözleşmelerle tanımlanması yaklaşık aynı dönemlere tekabül eden ‘soykırım’ kavramında olduğu gibi ‘apartheid’ kavramı da; ilk örneği bağlamından ayrı ele alınması gereken bir kavram. Günümüzde bu suçları, karakteristik kaynaklarıyla ilişkilendirmenin doğru bir yaklaşım olmadığına vurgu yapan Taner Akçam şöyle demektedir."
+        },
+        {
+            title: "NAZA filminin ardından — Gülayşe Koçak",
+            url: "https://medyascope.tv/2026/10/27/naza-filminin-ardindan-gulayse-kocak-yazdi/",
+            image: "assets/naza.png",
+            imageAlt: "NAZA Belgeseli",
+            lead: "Gülayşe Koçak yazdı:",
+            excerpt: "NAZA belgeselini izlemeye çok çekinerek gitmiştim. Endişem meğer yersizmiş. Belgeselde Gazzeli çocukların dayanılmaz görüntüleriyle karşılaşmaktan korkuyordum. Filistin’e Özgürlük Platformu’nun (FÖP) bir üyesi olarak, Filistinlilerin acılarıyla ve acı görüntüleriyle öyle hemhâl olmuş durumdayım ki, filmi ne kadar merak etsem de içimde güçlü bir direnç hissediyordum."
+        }
+    ];
+
+    const announcementsArchiveModal = document.getElementById('announcements-archive-modal');
+    const announcementsArchiveListEl = document.getElementById('announcements-archive-list');
+    const openAnnouncementsArchiveBtn = document.getElementById('open-announcements-archive-btn');
+    const closeAnnouncementsArchiveModalBtn = document.getElementById('close-announcements-archive-modal');
+
+    function escapeAnnouncementHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function renderAnnouncementsArchiveList() {
+        if (!announcementsArchiveListEl) return;
+        announcementsArchiveListEl.innerHTML = announcementsArchiveItems.map(item => `
+            <article class="glass-card announcement-archive-item">
+                ${item.image ? `
+                    <div class="announcement-archive-media">
+                        <a href="${escapeAnnouncementHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+                            <img src="${escapeAnnouncementHtml(item.image)}" alt="${escapeAnnouncementHtml(item.imageAlt || item.title)}" class="announcement-archive-img">
+                        </a>
+                    </div>
+                ` : ''}
+                <div class="announcement-archive-body">
+                    <h4 class="announcement-archive-title">
+                        <a href="${escapeAnnouncementHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeAnnouncementHtml(item.title)}</a>
+                    </h4>
+                    ${(item.lead || item.excerpt) ? `
+                        <p class="announcement-archive-excerpt">
+                            ${item.lead ? `<strong>${escapeAnnouncementHtml(item.lead)}</strong> ` : ''}${escapeAnnouncementHtml(item.excerpt || '')}
+                        </p>
+                    ` : ''}
+                    <a href="${escapeAnnouncementHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary announcement-archive-link">
+                        Yazının tamamını oku →
+                    </a>
+                </div>
+            </article>
+        `).join('');
+    }
+
+    function openAnnouncementsArchiveModal() {
+        renderAnnouncementsArchiveList();
+        if (announcementsArchiveModal && !announcementsArchiveModal.open) {
+            announcementsArchiveModal.showModal();
+        }
+    }
+
+    window.announcementsArchiveItems = announcementsArchiveItems;
+    window.renderAnnouncementsArchiveList = renderAnnouncementsArchiveList;
+    window.openAnnouncementsArchiveModal = openAnnouncementsArchiveModal;
+
+    renderAnnouncementsArchiveList();
+
+    openAnnouncementsArchiveBtn?.addEventListener('click', openAnnouncementsArchiveModal);
+
+    closeAnnouncementsArchiveModalBtn?.addEventListener('click', () => announcementsArchiveModal?.close());
+    announcementsArchiveModal?.addEventListener('click', (e) => {
+        if (e.target === announcementsArchiveModal) announcementsArchiveModal.close();
+    });
+
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             if (vicdanFilesModal?.open) vicdanFilesModal.close();
@@ -533,6 +619,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (sokaginSesiModal?.open) sokaginSesiModal.close();
             if (featuredActionModal?.open) featuredActionModal.close();
             if (eylemeKatilModal?.open) eylemeKatilModal.close();
+            if (announcementsArchiveModal?.open) announcementsArchiveModal.close();
         }
     });
 
