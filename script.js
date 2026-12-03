@@ -238,31 +238,106 @@ document.addEventListener('DOMContentLoaded', () => {
                     Türkiye'de de çeşitli illerde eylemlere destek olmalıyız.
                 </p>
             `
+        },
+        'gazze-sel-2026': {
+            author: "Saha Raporu • 3 Aralık 2026",
+            title: "Gazze'de sel: Yüzbinlerce Filistinlinin kaldığı çadır kentler sular altında kaldı",
+            image: "assets/gazze-sel.jpg",
+            imageAlt: "Gazze'de sel: Yüzbinlerce Filistinlinin kaldığı çadır kentler sular altında kaldı",
+            content: `
+                <p>İsrail'in Gazze Şeridi'ndeki saldırıları nedeniyle yerinden edilen yüz binlerce Filistinlinin yaşadığı çadırları su bastı.</p>
+                <p>Hafta boyunca şiddetli yağışların sürmesinin beklendiği Gazze'nin bazı bölgelerinde su göğüs seviyesine kadar yükseldi.</p>
+                <p>Bölgenin güneyindeki en büyük sağlık merkezi olan Nasır Hastanesi'nin büyük bölümü de sular altında kaldı.</p>
+                <p>Hamas, yerinden edilen Gazzelilerin barındığı 20 binden fazla çadırın su altında kaldığını açıkladı.</p>
+                <p>Örgüt, İsrail'i yerinden edilen sivillerin barınmasını sağlamak için gereken yardım malzemelerini ve bu konuda atılan adımları engellemekle suçladı.</p>
+                <p>Gazze'nin sınır kapılarını İsrail kontrol ediyor.</p>
+                <p>AFP haber ajansına konuşan bir İsrailli yetkili ise konuya dair "Çadırlar kış için en ideal [çözüm] değil" dedi. Reuters haber ajansına konuşan İbraim El-Kassas, "Yatacak yerimiz yok, çocuklarımız ve bebeklerimiz için yatacak yer bulamıyoruz" dedi.</p>
+                <p>38 yaşındaki ampüte Filistinli, "Böyle hayat mı olur, nereye gideceğiz?" diye duruma isyan etti.</p>
+                <p>Reuters'a yaşananları anlatan El-Kassas, fırtınadan önce çadırını güçlendirmek için üstüne bir kat daha muşamba serdiğini ancak hafta boyu süren yağış yüzünden çadırının yine de su aldığını söyledi.</p>
+                <p>Filistinli, savaş sebebiyle Gazze'nin altyapısının yerle bir olmasından ve sürekli göçe zorlanmaktan şikayet etti:</p>
+                <p>"Şimdiye kadar 15 kere yerimden edildim. [Gazze'nin] kuzeyinden güneyine, güneyden merkeze, merkezden kuzeye.</p>
+                <p>"Çadırlarımız bile defalarca söküp takmaktan hasar gördü. Şimdi de kış geldi, biz yaklaşık üç yıldır bu çadırlarla taşınıyoruz." AFP haber ajansına konuşan Muhammed Jneid ise çadır kentlerdeki durumu şöyle anlattı:</p>
+                <p>"İnsanlar ızdırap çekiyor, çocuklar sırılsıklam, sakladığımız erzakı bozuldu. Tüm kıyafetler ve yataklar su içinde."</p>
+                <p>Birleşmiş Milletler (BM) verisine göre Gazze'de yaşadığı tahmin edilen 2.1 milyon Filistinliden yaklaşık 1.4 milyonu çadır ya da derme çatma barakalarda yaşıyor.</p>
+                <p>Kasım'daki yağışlarda Han Yunus'ta dokuz aylık bir bebek hipotermiden yaşamını yitirdi. BM, hipotermiden kaynaklı kayıpların artabileceği konusunda uyardı.</p>
+                <p>Üçü çocuk beş Filistinli de sağanak sebebiyle hayatını kaybetti.</p>
+                <div class="article-related-box">
+                    <span class="article-related-label"><i class="fa-solid fa-box-archive"></i> Önceki Saha Raporu</span>
+                    <a href="#saha-raporu-zeytin-hasadi" class="article-related-link" data-open-article="2">
+                        <span>Batı Şeria'da Zeytin Hasadı ve Yerel Çiftçilerin Direnişi</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <span class="article-related-meta"><i class="fa-regular fa-calendar"></i> 25 Temmuz 2026 • Saha Raporu</span>
+                </div>
+            `
+        },
+        '2': {
+            author: "Saha Raporu • 25 Temmuz 2026",
+            title: "Batı Şeria'da Zeytin Hasadı ve Yerel Çiftçilerin Direnişi",
+            image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80",
+            imageAlt: "Batı Şeria Raporu",
+            content: `
+                <p class="lead-text">Topraklarına sahip çıkan Filistinli köylüler, uluslararası dayanışma gönüllüleriyle birlikte zeytin ağaçlarını korumaya devam ediyor.</p>
+                <p>Bu saha raporu Filistin'e Özgürlük Platformu arşivinde korunmaktadır.</p>
+                <div class="article-related-box">
+                    <span class="article-related-label"><i class="fa-solid fa-newspaper"></i> Güncel Saha Raporu</span>
+                    <a href="#saha-raporu-gazze-sel" class="article-related-link" data-open-article="gazze-sel-2026">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                        <span>Gazze'de sel: Yüzbinlerce Filistinlinin kaldığı çadır kentler sular altında kaldı</span>
+                    </a>
+                    <span class="article-related-meta"><i class="fa-regular fa-calendar"></i> 3 Aralık 2026 • Saha Raporu</span>
+                </div>
+            `
         }
     };
+
+    function openArticleModal(articleId) {
+        const data = authorArticles[articleId] || {
+            author: "Filistin'e Özgürlük Platformu",
+            title: "Analiz Makalesi",
+            content: "<p class='lead-text'>Bu makale Filistin'e Özgürlük Platformu kütüphanesinde yer almaktadır.</p>"
+        };
+
+        if (articleModalBody) {
+            const mediaHtml = data.image
+                ? `<div class="article-modal-media"><img src="${data.image}" alt="${data.imageAlt || data.title}"></div>`
+                : '';
+            articleModalBody.innerHTML = `
+                <span class="section-tag green-tag"><i class="fa-solid fa-pen-nib"></i> ${data.author}</span>
+                <h2 class="section-title" style="margin-top: 0.5rem; font-size: clamp(1.5rem, 3vw, 2rem);">${data.title}</h2>
+                ${mediaHtml}
+                <div class="article-modal-prose">${data.content}</div>
+            `;
+        }
+
+        if (articleModal) {
+            if (!articleModal.open) {
+                articleModal.showModal();
+            }
+            const modalContentEl = articleModal.querySelector('.modal-content');
+            if (modalContentEl) modalContentEl.scrollTop = 0;
+        }
+    }
 
     document.querySelectorAll('.btn-read-more').forEach(btn => {
         if (btn.classList.contains('open-world-voices-trigger') || btn.classList.contains('external-read-more-link') || btn.tagName === 'A') return;
         btn.addEventListener('click', () => {
-            const writerId = btn.getAttribute('data-writer');
-            const data = authorArticles[writerId] || {
-                author: "Filistin'e Özgürlük Platformu",
-                title: "Analiz Makalesi",
-                content: "<p class='lead-text'>Bu makale Filistin'e Özgürlük Platformu kütüphanesinde yer almaktadır.</p>"
-            };
-
-            if (articleModalBody) {
-                articleModalBody.innerHTML = `
-                    <span class="section-tag green-tag"><i class="fa-solid fa-pen-nib"></i> ${data.author}</span>
-                    <h2 class="section-title" style="margin-top: 0.5rem;">${data.title}</h2>
-                    <div style="color: var(--text-secondary); line-height: 1.8; margin-top: 1.5rem;">${data.content}</div>
-                `;
-            }
-            articleModal?.showModal();
+            const articleId = btn.getAttribute('data-writer') || btn.getAttribute('data-article');
+            openArticleModal(articleId);
         });
     });
 
+    articleModalBody?.addEventListener('click', (e) => {
+        const trigger = e.target.closest('[data-open-article]');
+        if (!trigger) return;
+        e.preventDefault();
+        openArticleModal(trigger.getAttribute('data-open-article'));
+    });
+
     closeArticleModalBtn?.addEventListener('click', () => articleModal?.close());
+    articleModal?.addEventListener('click', (e) => {
+        if (e.target === articleModal) articleModal.close();
+    });
 
     /* --------------------------------------------------------------------------
        9. Custom Audio Player
@@ -611,6 +686,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
+            if (articleModal?.open) articleModal.close();
             if (vicdanFilesModal?.open) vicdanFilesModal.close();
             if (fopActionsModal?.open) fopActionsModal.close();
             if (yemenStatementModal?.open) yemenStatementModal.close();
