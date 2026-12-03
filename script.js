@@ -288,8 +288,73 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span class="article-related-meta"><i class="fa-regular fa-calendar"></i> 3 Aralık 2026 • Saha Raporu</span>
                 </div>
             `
+        },
+        'hollanda-filistin-eylemi': {
+            author: "Avrupa & Dünya • Küresel İntifada",
+            tagClass: "red-tag",
+            tagIcon: "fa-earth-americas",
+            title: "Hollanda'da 200 bin kişi Filistin İçin Sokaktaydı!",
+            image: "assets/hollanda-filistin-eylemi.webp",
+            imageAlt: "Hollanda'da 200 bin kişi Filistin İçin Sokaktaydı!",
+            imageClass: "article-modal-media--portrait",
+            content: `
+                <p>Amsterdam'da en az 200 bin kişi, hükûmetin İsrail politikasını protesto etti. Göstericiler, Filistin'deki saldırıların durdurulmasını ve İsrail'e yönelik yaptırımların artırılmasını istedi.</p>
+                <p>Hollanda'nın başkenti Amsterdam'da yüz binlerce kişi, hükûmetin İsrail politikasını protesto etmek için sokaklara çıktı. 'Kırmızı Çizgi' (Rode Lijn) adı verilen gösteriye organizatörlere göre en az 200 bin kişi katıldı. Göstericiler, Hollanda hükûmetinden İsrail'e yönelik siyasi, ekonomik ve diplomatik baskıyı artırmasını istedi.</p>
+                <p><a href="https://nos.nl/artikel/2638553-zeker-200-000-mensen-bij-rode-lijn-demonstratie-in-amsterdam-zegt-organisatie" target="_blank" rel="noopener noreferrer" class="article-inline-link">NOS</a>'un haberine göre protestocuların büyük bölümü kırmızı kıyafetler giydi. Gösteride Filistin bayraklarının yanı sıra 'Siyonizm ırkçılıktır', 'Apartheid rejimine Hollanda desteğine hayır' ve 'Özgür Filistin' yazılı pankartlar taşındı.</p>
+                <p>Göstericiler, Museumplein Meydanı'nda toplanarak Vondelpark çevresinde yürüdü. Yürüyüş yine aynı meydanda sona erdi.</p>
+                <h3 class="article-modal-subheading">13 kuruluş ortak çağrı yaptı</h3>
+                <p>Gösteri, aralarında Uluslararası Af Örgütü (Amnesty International), Oxfam Novib ve Save the Children'ın da bulunduğu 13 kuruluş tarafından düzenlendi.</p>
+                <p>Organizatörler, Başbakan Rob Jetten liderliğindeki hükûmetten Filistin topraklarındaki yasa dışı işgalin sona erdirilmesi için İsrail'e mümkün olan en güçlü baskıyı uygulamasını talep etti.</p>
+                <p>Gösteride eski bakan Lilianne Ploumen, Gazze'den gazeteci Amal Helles ve Filistinli aktivist Omar Barghouti konuşma yaptı. Eski siyasetçiler Job Cohen ve Jozias van Aartsen de yürüyüşe katıldı.</p>
+                <p>Bu, Hollanda'da düzenlenen dördüncü 'Kırmızı Çizgi' gösterisi oldu. Geçen yıl ekim ayında gerçekleştirilen bir önceki protestoya organizatörlerin tahminine göre 250 bin kişi katılmıştı.</p>
+                <h3 class="article-modal-subheading">Başbakan Jetten gösteriye katılmadı</h3>
+                <p>Hollanda Başbakanı Rob Jetten, geçen yıl D66 lideriyken düzenlenen protestoya katılmıştı. Ancak bu kez başbakanlık görevi nedeniyle gösteriye katılmadı.</p>
+                <p>Jetten, artık farklı bir konumda bulunduğunu belirterek katılmama kararını savundu.</p>
+                <p>D66 lideriyken Gazze'de yaşananları 'soykırım' olarak nitelendiren Jetten'in başbakan olduktan sonra bu ifadeyi kullanmaması da eleştirilerin hedefinde.</p>
+                <p>Başbakan, bu konudaki sorulara verdiği yanıtta hükûmetin öncelikli görevinin daha fazla şiddeti ve gerilimi önlemek olduğunu söyledi.</p>
+                <div class="article-related-box article-related-box--red">
+                    <span class="article-related-label article-related-label--red"><i class="fa-solid fa-box-archive"></i> Önceki Haberler</span>
+                    <button type="button" class="article-archive-btn" data-open-article="dunya-limanlarinda-eylemler-30-ekim">
+                        <span>30 Ekim'de Dünya Limanlarında Eylemler</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            `
+        },
+        'dunya-limanlarinda-eylemler-30-ekim': {
+            author: "Avrupa & Dünya • Önceki Haberler",
+            tagClass: "red-tag",
+            tagIcon: "fa-box-archive",
+            title: "30 Ekim'de Dünya Limanlarında Eylemler",
+            image: "assets/kuresel_intifada_crowd.jpg",
+            imageAlt: "Küresel Mitingler",
+            content: `
+                <p>Yarın Rıhtım İşçilerinin Uluslararası Filistin Dayanışma Eylemi var. Büyük olacak diyorlar. 40'tan fazla limandaki işçiler Gazze için grevde. “Soykırıma liman yok!” talebiyle düzenlenen Uluslararası Eylem Günü’nde liman işçilerinin yanındayız!</p>
+                <div class="article-archive-links-box">
+                    <div class="article-archive-links-header">
+                        <span class="article-related-label article-related-label--red"><i class="fa-solid fa-earth-americas"></i> İlgili Bağlantılar</span>
+                        <button type="button" class="article-world-voices-btn" data-open-world-voices>
+                            <i class="fa-solid fa-earth-americas"></i> Tüm Dünya Ayakta <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <div class="article-archive-links-list" data-world-voices-inline-links></div>
+                </div>
+                <div class="article-related-box article-related-box--red">
+                    <span class="article-related-label article-related-label--red"><i class="fa-solid fa-newspaper"></i> Güncel Haber</span>
+                    <a href="#avrupa-dunya-hollanda-filistin-eylemi" class="article-related-link" data-open-article="hollanda-filistin-eylemi">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                        <span>Hollanda'da 200 bin kişi Filistin İçin Sokaktaydı!</span>
+                    </a>
+                </div>
+            `
         }
     };
+
+    function resetArticleModalScroll() {
+        if (articleModal) articleModal.scrollTop = 0;
+        const modalContentEl = articleModal?.querySelector('.modal-content');
+        if (modalContentEl) modalContentEl.scrollTop = 0;
+    }
 
     function openArticleModal(articleId) {
         const data = authorArticles[articleId] || {
@@ -299,23 +364,39 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         if (articleModalBody) {
+            const tagClass = data.tagClass || 'green-tag';
+            const tagIcon = data.tagIcon || 'fa-pen-nib';
+            const mediaClass = data.imageClass ? ` ${data.imageClass}` : '';
             const mediaHtml = data.image
-                ? `<div class="article-modal-media"><img src="${data.image}" alt="${data.imageAlt || data.title}"></div>`
+                ? `<div class="article-modal-media${mediaClass}"><img src="${data.image}" alt="${data.imageAlt || data.title}"></div>`
                 : '';
             articleModalBody.innerHTML = `
-                <span class="section-tag green-tag"><i class="fa-solid fa-pen-nib"></i> ${data.author}</span>
-                <h2 class="section-title" style="margin-top: 0.5rem; font-size: clamp(1.5rem, 3vw, 2rem);">${data.title}</h2>
+                <span class="section-tag ${tagClass}"><i class="fa-solid ${tagIcon}"></i> ${data.author}</span>
+                <h2 class="section-title article-modal-title">${data.title}</h2>
                 ${mediaHtml}
                 <div class="article-modal-prose">${data.content}</div>
             `;
+
+            const inlineLinksContainer = articleModalBody.querySelector('[data-world-voices-inline-links]');
+            if (inlineLinksContainer && typeof getOrderedWorldVoicesLinks === 'function') {
+                inlineLinksContainer.innerHTML = getOrderedWorldVoicesLinks().map(item => `
+                    <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="article-source-link">
+                        <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                        <span>${item.title}</span>
+                    </a>
+                `).join('');
+            }
         }
 
         if (articleModal) {
-            if (!articleModal.open) {
+            const wasOpen = articleModal.open;
+            if (!wasOpen) {
                 articleModal.showModal();
+            } else {
+                closeArticleModalBtn?.focus({ preventScroll: true });
             }
-            const modalContentEl = articleModal.querySelector('.modal-content');
-            if (modalContentEl) modalContentEl.scrollTop = 0;
+            resetArticleModalScroll();
+            requestAnimationFrame(resetArticleModalScroll);
         }
     }
 
@@ -328,6 +409,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     articleModalBody?.addEventListener('click', (e) => {
+        const worldVoicesTrigger = e.target.closest('[data-open-world-voices]');
+        if (worldVoicesTrigger) {
+            e.preventDefault();
+            openWorldVoicesModal();
+            return;
+        }
         const trigger = e.target.closest('[data-open-article]');
         if (!trigger) return;
         e.preventDefault();
@@ -686,12 +773,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
+            if (worldVoicesModal?.open) {
+                worldVoicesModal.close();
+                return;
+            }
             if (articleModal?.open) articleModal.close();
             if (vicdanFilesModal?.open) vicdanFilesModal.close();
             if (fopActionsModal?.open) fopActionsModal.close();
             if (yemenStatementModal?.open) yemenStatementModal.close();
             if (booksArticlesModal?.open) booksArticlesModal.close();
-            if (worldVoicesModal?.open) worldVoicesModal.close();
             if (sokaginSesiModal?.open) sokaginSesiModal.close();
             if (featuredActionModal?.open) featuredActionModal.close();
             if (eylemeKatilModal?.open) eylemeKatilModal.close();
