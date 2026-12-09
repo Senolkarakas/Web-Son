@@ -771,6 +771,46 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target === announcementsArchiveModal) announcementsArchiveModal.close();
     });
 
+    /* --------------------------------------------------------------------------
+       21. Nimet Yallıaltan — Mavi Mikrofon Röportajları Modal Controls
+       -------------------------------------------------------------------------- */
+    const nimetInterviewsModal = document.getElementById('nimet-interviews-modal');
+    const openNimetInterviewsBtn = document.getElementById('open-nimet-interviews-btn');
+    const closeNimetInterviewsModalBtn = document.getElementById('close-nimet-interviews-modal');
+
+    if (!('commandForElement' in HTMLButtonElement.prototype)) {
+        openNimetInterviewsBtn?.addEventListener('click', () => {
+            if (nimetInterviewsModal && !nimetInterviewsModal.open) {
+                nimetInterviewsModal.showModal();
+            }
+        });
+        closeNimetInterviewsModalBtn?.addEventListener('click', () => {
+            nimetInterviewsModal?.close();
+        });
+    }
+
+    if (nimetInterviewsModal && !('closedBy' in HTMLDialogElement.prototype)) {
+        const isOutsideDialog = (event, dialog) => {
+            const rect = dialog.getBoundingClientRect();
+            return (
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom
+            );
+        };
+        let pressedOutside = false;
+        nimetInterviewsModal.addEventListener('pointerdown', (event) => {
+            pressedOutside = isOutsideDialog(event, nimetInterviewsModal);
+        });
+        nimetInterviewsModal.addEventListener('pointerup', (event) => {
+            if (pressedOutside && isOutsideDialog(event, nimetInterviewsModal)) {
+                nimetInterviewsModal.close();
+            }
+            pressedOutside = false;
+        });
+    }
+
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             if (worldVoicesModal?.open) {
