@@ -2877,6 +2877,126 @@ button { cursor: pointer; }
     background: rgba(15, 23, 42, 0.04);
 }
 
+/* ==========================================================================
+   Hind Rajab Vakfı — Ana Sayfa Tanıtım Bölümü (#hind-rajab-vakfi)
+   ========================================================================== */
+.hrf-section {
+    border-top: 1px solid var(--border-color);
+    background: linear-gradient(180deg, rgba(17, 24, 39, 0.45) 0%, var(--bg-main) 100%);
+}
+
+[data-theme="light"] .hrf-section {
+    background: linear-gradient(180deg, rgba(241, 245, 249, 0.85) 0%, var(--bg-main) 100%);
+}
+
+.hrf-card {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: clamp(1.5rem, 3.2vw, 2.5rem);
+    display: grid;
+    grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+    gap: clamp(1.5rem, 3.5vw, 2.75rem);
+    align-items: center;
+    border-left: 4px solid var(--palestine-gold);
+}
+
+.hrf-media {
+    margin: 0;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: #1C1C1C;
+    box-shadow: var(--shadow-sm);
+}
+
+.hrf-logo-img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.hrf-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+    min-width: 0;
+}
+
+.hrf-description {
+    font-size: clamp(1rem, 1.4vw, 1.1rem);
+    line-height: 1.82;
+    color: var(--text-primary);
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.hrf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+}
+
+.hrf-cta-btn {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
+}
+
+.hrf-cta-btn:focus-visible,
+.hrf-source-link:focus-visible {
+    outline: 2px solid var(--palestine-gold);
+    outline-offset: 2px;
+}
+
+.hrf-footer-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+}
+
+.hrf-fop-note {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    line-height: 1.5;
+}
+
+.hrf-fop-note i {
+    margin-top: 0.2rem;
+    color: var(--palestine-gold);
+    flex-shrink: 0;
+}
+
+.hrf-source-link {
+    width: fit-content;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--palestine-gold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color var(--transition-fast);
+}
+
+.hrf-source-link:hover {
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .hrf-source-link {
+    color: var(--palestine-green);
+}
+
+[data-theme="light"] .hrf-source-link:hover {
+    color: var(--palestine-red);
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
@@ -2947,4 +3067,7 @@ button { cursor: pointer; }
     .bds-news-card-body,
     .bds-target-card { padding: 1.25rem; }
     .hiz-bds-nav-link { font-size: 0.78rem; padding: 0.42rem 0.7rem; }
+    .hrf-card { grid-template-columns: minmax(0, 1fr); padding: 1.35rem; gap: 1.35rem; }
+    .hrf-media { max-width: 280px; width: 100%; margin: 0 auto; }
+    .hrf-cta-btn { width: 100%; }
 }
