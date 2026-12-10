@@ -47,12 +47,13 @@
             <nav class="nav-menu" id="nav-menu">
                 <a href="#gunce" class="nav-link active"><i class="fa-solid fa-newspaper"></i> Günce</a>
                 <a href="#kuresel-intifada" class="nav-link"><i class="fa-solid fa-globe red-text"></i> Küresel İntifada</a>
+                <a href="#kuresel-bds" class="nav-link"><i class="fa-solid fa-bullhorn green-text"></i> Küresel BDS</a>
                 <a href="#vicdan-mahkemesi" class="nav-link"><i class="fa-solid fa-gavel gold-text"></i> Vicdan Mahkemesi</a>
                 <a href="#savasa-hayir" class="nav-link"><i class="fa-solid fa-hand-peace green-text"></i> Savaşa Hayır İnisiyatifi</a>
                 <a href="#arsiv" class="nav-link"><i class="fa-solid fa-box-archive gold-text"></i> Arşiv</a>
                 <a href="#biz-kimiz" class="nav-link"><i class="fa-solid fa-users"></i> Biz Kimiz</a>
                 <a href="#eylemler" class="nav-link"><i class="fa-solid fa-calendar-check"></i> Eylem & Stantlar</a>
-                <a href="https://www.youtube.com/@FilistineOzgurlukPlatformu" target="_blank" class="nav-link"><i class="fa-brands fa-youtube red-text"></i> YouTube</a>
+                <a href="https://www.youtube.com/@FilistineOzgurlukPlatformu" target="_blank" rel="noopener noreferrer" class="nav-link"><i class="fa-brands fa-youtube red-text"></i> YouTube</a>
             </nav>
 
             <!-- Quick Action & Theme Controls -->
@@ -87,6 +88,7 @@
         <nav class="drawer-nav">
             <a href="#gunce" class="drawer-link"><i class="fa-solid fa-newspaper"></i> Filistin Güncesi</a>
             <a href="#kuresel-intifada" class="drawer-link"><i class="fa-solid fa-globe red-text"></i> Küresel İntifada</a>
+            <a href="#kuresel-bds" class="drawer-link"><i class="fa-solid fa-bullhorn green-text"></i> Küresel BDS</a>
             <a href="#vicdan-mahkemesi" class="drawer-link"><i class="fa-solid fa-gavel gold-text"></i> Vicdan Mahkemesi</a>
             <a href="#savasa-hayir" class="drawer-link"><i class="fa-solid fa-hand-peace green-text"></i> Savaşa Hayır İnisiyatifi</a>
             <a href="#arsiv" class="drawer-link"><i class="fa-solid fa-box-archive gold-text"></i> Dijital Arşiv</a>
@@ -452,6 +454,36 @@
                     </div>
                 </div>
             </div>
+        </section>
+
+        <!-- SECTION: Küresel BDS (Boykot, Yatırımların Geri Çekilmesi ve Yaptırımlar) -->
+        <section class="section bds-home-section bds-anchor-target" id="kuresel-bds">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag green-tag"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> BOYKOT • YATIRIMLARI GERİ ÇEKME • YAPTIRIM</span>
+                    <h2 class="section-title">Küresel BDS: Boykot, Yatırımların Geri Çekilmesi ve Yaptırımlar</h2>
+                    <p class="section-subtitle">
+                        Filistin halkıyla dayanışmayı kolektif eyleme dönüştürelim. Tüketim boykotundan akademik ve kültürel boykota, yatırımların geri çekilmesinden yaptırım çağrılarına kadar BDS kampanyalarını, hedeflerini ve kazanımlarını takip edin.
+                    </p>
+                </div>
+
+                <!-- Ortak bds-data.js verisinden beslenen tanıtım ve öne çıkan haber alanı -->
+                <div id="kuresel-bds-dynamic">
+                    <noscript>
+                        <div class="glass-panel" style="padding: 1.5rem;">
+                            <p>Ayrıntılı Küresel BDS rehberi, boykot listesi ve haber arşivi için ilgili bölümlere geçebilirsiniz:</p>
+                            <ul>
+                                <li><a href="bds.html#bds-nedir">BDS Nedir?</a></li>
+                                <li><a href="bds.html#boykot-listesi">Boykot Listesi ve Kampanya Hedefleri</a></li>
+                                <li><a href="bds.html#bds-haberler">Öne Çıkan BDS Haberleri</a></li>
+                                <li><a href="bds.html#nasil-katilabilirim">Nasıl Katılabilirim?</a></li>
+                            </ul>
+                        </div>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
         <!-- SECTION: Vicdan Mahkemesi (Dedicated Requested Section) -->
         <section class="section vicdan-mahkemesi-section dark-surface" id="vicdan-mahkemesi">
             <div class="container">
@@ -1090,6 +1122,8 @@
                     <ul class="footer-nav">
                         <li><a href="#gunce">Filistin Güncesi</a></li>
                         <li><a href="#kuresel-intifada">Küresel İntifada</a></li>
+                        <li><a href="#kuresel-bds">Küresel BDS</a></li>
+                        <li><a href="bds.html">Küresel BDS Rehberi</a></li>
                         <li><a href="#savasa-hayir">Savaşa Hayır İnisiyatifi</a></li>
                         <li><a href="#arsiv">Dijital Filistin Arşivi</a></li>
                         <li><a href="#biz-kimiz">Biz Kimiz?</a></li>
@@ -2245,6 +2279,8 @@
     <div id="toast-container" class="toast-container"></div>
 
     <!-- Main JavaScript -->
+    <script src="bds-data.js"></script>
+    <script src="bds.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

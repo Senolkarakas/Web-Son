@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Küresel BDS Rehberi: Boykot, Yatırımların Geri Çekilmesi ve Yaptırımlar | Filistin'e Özgürlük Platformu</title>
+    <meta name="description" content="Filistin'e Özgürlük Platformu (FÖP) tarafından BDS Movement ve BDS Türkiye resmî kaynakları esas alınarak hazırlanan Küresel BDS tanıtım, boykot listesi, kampanya alanları ve haber arşivi rehberi.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="bds-detail-page">
+
+    <!-- Dynamic Reading Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Announcement & Urgent Ticker -->
+    <div class="urgent-ticker">
+        <div class="ticker-content">
+            <span class="ticker-badge"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></span>
+            <span class="ticker-text">Acil Çağrı: Batı Şeria'da artan şiddete sessiz kalmayalım, soykırımı durduralım!</span>
+        </div>
+    </div>
+
+    <!-- Navbar Section -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="Filistin'e Özgürlük Ana Sayfası">
+                <svg viewBox="0 0 420 180" class="official-logo-svg" aria-hidden="true">
+                    <rect x="24" y="8" width="14" height="82" class="top-stripe" />
+                    <rect x="24" y="90" width="14" height="82" fill="#007A3D" />
+                    <polygon points="0,50 0,130 58,90" fill="#E4312B" />
+                    <text x="76" y="74" font-size="64" font-weight="800" class="logo-text">Filistin’e</text>
+                    <text x="76" y="152" font-size="64" font-weight="800" class="logo-text">Özgürlük</text>
+                </svg>
+            </a>
+
+            <!-- Desktop Navigation Menu (Küresel BDS her zaman ana sayfadaki tanıtım bölümüne gider) -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Ana menü">
+                <a href="index.html#gunce" class="nav-link"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Günce</a>
+                <a href="index.html#kuresel-intifada" class="nav-link"><i class="fa-solid fa-globe red-text" aria-hidden="true"></i> Küresel İntifada</a>
+                <a href="index.html#kuresel-bds" class="nav-link active" aria-current="page"><i class="fa-solid fa-bullhorn green-text" aria-hidden="true"></i> Küresel BDS</a>
+                <a href="index.html#vicdan-mahkemesi" class="nav-link"><i class="fa-solid fa-gavel gold-text" aria-hidden="true"></i> Vicdan Mahkemesi</a>
+                <a href="index.html#savasa-hayir" class="nav-link"><i class="fa-solid fa-hand-peace green-text" aria-hidden="true"></i> Savaşa Hayır İnisiyatifi</a>
+                <a href="index.html#arsiv" class="nav-link"><i class="fa-solid fa-box-archive gold-text" aria-hidden="true"></i> Arşiv</a>
+                <a href="index.html#biz-kimiz" class="nav-link"><i class="fa-solid fa-users" aria-hidden="true"></i> Biz Kimiz</a>
+                <a href="index.html#eylemler" class="nav-link"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Eylem &amp; Stantlar</a>
+                <a href="https://www.youtube.com/@FilistineOzgurlukPlatformu" target="_blank" rel="noopener noreferrer" class="nav-link"><i class="fa-brands fa-youtube red-text" aria-hidden="true"></i> YouTube</a>
+            </nav>
+
+            <!-- Quick Action & Theme Controls -->
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" title="Karanlık / Aydınlık Mod" aria-label="Tema Değiştir">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                </button>
+                <a href="index.html#eylemler" class="btn btn-primary nav-cta">
+                    <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Eyleme Katıl
+                </a>
+                <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü Aç/Kapat" aria-controls="mobile-drawer">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobil menü">
+        <div class="drawer-header">
+            <a href="index.html" class="brand-logo sm" aria-label="Filistin'e Özgürlük Ana Sayfası">
+                <svg viewBox="0 0 420 180" class="official-logo-svg" aria-hidden="true">
+                    <rect x="24" y="8" width="14" height="82" class="top-stripe" />
+                    <rect x="24" y="90" width="14" height="82" fill="#007A3D" />
+                    <polygon points="0,50 0,130 58,90" fill="#E4312B" />
+                    <text x="76" y="74" font-size="64" font-weight="800" class="logo-text">Filistin’e</text>
+                    <text x="76" y="152" font-size="64" font-weight="800" class="logo-text">Özgürlük</text>
+                </svg>
+            </a>
+            <button type="button" class="drawer-close" id="drawer-close" aria-label="Menüyü Kapat"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <nav class="drawer-nav" aria-label="Mobil bağlantılar">
+            <a href="index.html" class="drawer-link"><i class="fa-solid fa-house" aria-hidden="true"></i> Ana Sayfa</a>
+            <a href="index.html#gunce" class="drawer-link"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Filistin Güncesi</a>
+            <a href="index.html#kuresel-intifada" class="drawer-link"><i class="fa-solid fa-globe red-text" aria-hidden="true"></i> Küresel İntifada</a>
+            <a href="index.html#kuresel-bds" class="drawer-link"><i class="fa-solid fa-bullhorn green-text" aria-hidden="true"></i> Küresel BDS</a>
+            <a href="index.html#vicdan-mahkemesi" class="drawer-link"><i class="fa-solid fa-gavel gold-text" aria-hidden="true"></i> Vicdan Mahkemesi</a>
+            <a href="index.html#savasa-hayir" class="drawer-link"><i class="fa-solid fa-hand-peace green-text" aria-hidden="true"></i> Savaşa Hayır İnisiyatifi</a>
+            <a href="index.html#arsiv" class="drawer-link"><i class="fa-solid fa-box-archive gold-text" aria-hidden="true"></i> Dijital Arşiv</a>
+            <a href="index.html#biz-kimiz" class="drawer-link"><i class="fa-solid fa-users" aria-hidden="true"></i> Biz Kimiz?</a>
+            <a href="index.html#savas-suclari" class="drawer-link"><i class="fa-solid fa-scale-unbalanced-flip" aria-hidden="true"></i> İsrail'in Savaş Suçları</a>
+            <a href="index.html#eylemler" class="drawer-link"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Eylem &amp; Stant Çağrıları</a>
+            <a href="https://www.youtube.com/@FilistineOzgurlukPlatformu" target="_blank" rel="noopener noreferrer" class="drawer-link"><i class="fa-brands fa-youtube red-text" aria-hidden="true"></i> YouTube Yayınları</a>
+        </nav>
+        <div class="drawer-footer">
+            <a href="index.html#eylemler" class="btn btn-primary btn-block"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Eyleme Katıl</a>
+        </div>
+    </div>
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+    <main>
+        <!-- BDS Page Hero & Top Bar -->
+        <section class="bds-page-hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="container bds-hero-inner">
+                <div class="bds-top-return-bar">
+                    <a href="index.html" class="bds-back-link">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Ana Sayfaya Dön
+                    </a>
+                    <span class="bds-date-chip">
+                        <i class="fa-regular fa-clock" aria-hidden="true"></i> Son kontrol tarihi: <strong data-bds-last-checked>10 Aralık 2026</strong>
+                    </span>
+                </div>
+
+                <div class="bds-hero-copy">
+                    <span class="section-tag green-tag">
+                        <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> FÖP BİLGİLENDİRME VE DAYANIŞMA REHBERİ
+                    </span>
+                    <h1 class="bds-page-title">Küresel BDS: Boykot, Yatırımların Geri Çekilmesi ve Yaptırımlar</h1>
+                    <p class="bds-page-lead">
+                        Filistin halkıyla dayanışmayı kolektif eyleme dönüştürelim. Tüketim boykotundan akademik ve kültürel boykota, yatırımların geri çekilmesinden yaptırım çağrılarına kadar BDS kampanyalarını, hedeflerini ve kazanımlarını resmî kaynaklara dayanarak takip edin.
+                    </p>
+                </div>
+
+                <!-- FÖP Bilgilendirme Notu -->
+                <aside class="glass-panel bds-disclaimer-banner" aria-label="Bilgilendirme notu">
+                    <i class="fa-solid fa-circle-info gold-text" aria-hidden="true"></i>
+                    <p>
+                        <strong>FÖP Bilgilendirme Notu:</strong> Bu sayfa, Filistin’e Özgürlük Platformu (FÖP) tarafından
+                        <a href="https://bdsmovement.net/" target="_blank" rel="noopener noreferrer">bdsmovement.net</a> ve
+                        <a href="https://bdsturkiye.org/" target="_blank" rel="noopener noreferrer">bdsturkiye.org</a>
+                        resmî kaynakları temel alınarak hazırlanmıştır; BDS hareketinin resmî web sitesi değildir. Kayıtlar düzenli aralıklarla elle doğrulanır; son kaynak kontrolü <strong data-bds-last-checked>10 Aralık 2026</strong> tarihinde yapılmıştır.
+                    </p>
+                </aside>
+
+                <!-- Sayfa İçi Hızlı Bölüm Gezinme Çubuğu -->
+                <nav class="bds-subnav" aria-label="BDS sayfası bölümleri">
+                    <a href="#bds-nedir" class="bds-subnav-link"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> BDS Nedir?</a>
+                    <a href="#boykot-listesi" class="bds-subnav-link"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Boykot Listesi ve Hedefler</a>
+                    <a href="#kampanya-alanlari" class="bds-subnav-link"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Kampanya Alanları</a>
+                    <a href="#bds-haberler" class="bds-subnav-link"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Öne Çıkan Haberler &amp; Arşiv</a>
+                    <a href="#nasil-katilabilirim" class="bds-subnav-link"><i class="fa-solid fa-hands-holding-circle" aria-hidden="true"></i> Nasıl Katılabilirim?</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- SECTION 1: BDS NEDİR? -->
+        <section class="section bds-anchor-target dark-surface" id="bds-nedir">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag green-tag"><i class="fa-solid fa-landmark" aria-hidden="true"></i> 2005 FİLİSTİN SİVİL TOPLUM ÇAĞRISI</span>
+                    <h2 class="section-title">BDS Nedir?</h2>
+                    <p class="section-subtitle">
+                        Boykot, Yatırımların Geri Çekilmesi ve Yaptırımlar (BDS); Filistin halkının özgürlük, adalet ve eşitlik hakkı için Filistin sivil toplumunun öncülüğünde yürütülen şiddet içermeyen küresel bir dayanışma hareketidir.
+                    </p>
+                </div>
+
+                <!-- 2005 Çağrısı & FÖP Notu + Kolektif Mücadele -->
+                <div class="grid grid-2 bds-what-grid">
+                    <article class="glass-panel bds-info-panel">
+                        <h3 class="bds-panel-heading"><i class="fa-solid fa-scroll gold-text" aria-hidden="true"></i> 2005 Çağrısı ve Hareketin İlkeleri</h3>
+                        <p>
+                            BDS hareketi, <strong>9 Temmuz 2005</strong> tarihinde 170’ten fazla Filistinli sendika, mülteci ağı, kadın örgütü, meslek birliği ve halk direniş komitesinin ortak çağrısıyla başlatıldı. Güney Afrika’daki apartheid karşıtı mücadeleden ilham alan hareket, Filistinlilerin de tüm insanlıkla aynı temel haklara sahip olduğu ilkesine dayanır.
+                        </p>
+                        <p>
+                            Hareket, <strong>Filistin BDS Ulusal Komitesi (BNC)</strong> öncülüğünde yürütülür. BDS kapsayıcı ve ırkçılık karşıtı bir insan hakları hareketidir; antisemitizm ve İslamofobi dâhil her türlü ayrımcılığa ilkesel olarak karşıdır ve kimlikleri değil, devletlerin, şirketlerin ve kurumların <strong>belgelenmiş suç ortaklığını</strong> hedef alır.
+                        </p>
+                        <div class="bds-source-links-row">
+                            <a href="https://bdsmovement.net/what-bds" target="_blank" rel="noopener noreferrer" class="bds-inline-source-link">
+                                BDS Movement — What is BDS? <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://bdsturkiye.org/bds-nedir/filistin-sivil-toplumundan-israile-boykot-cagrisi/" target="_blank" rel="noopener noreferrer" class="bds-inline-source-link">
+                                BDS Türkiye — 2005 Çağrı Metni <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="glass-panel bds-info-panel">
+                        <h3 class="bds-panel-heading"><i class="fa-solid fa-people-arrows green-text" aria-hidden="true"></i> Bireysel Tercihten Kolektif Mücadeleye</h3>
+                        <p>
+                            Bireysel tüketim boykotu önemli bir başlangıçtır; ancak BDS’nin stratejik rehberlerinin vurguladığı gibi gerçek ve kalıcı etki, bireysel tercihlerin <strong>sendikalar, üniversiteler, belediyeler, meslek odaları ve sivil toplum koalisyonları</strong> üzerinden kolektif kampanyalara dönüştürülmesiyle yaratılır.
+                        </p>
+                        <p>
+                            Sosyal medyada dolaşan yüzlerce markalık doğrulanmamış listeler yerine, işgal ve soykırım ekonomisiyle açık ve doğrudan bağı belgelenmiş az sayıda stratejik hedefe odaklanmak; kurumları sözleşmelerini iptal etmeye, yatırımlarını çekmeye ve kamu politikalarını değiştirmeye zorlar.
+                        </p>
+                        <div class="bds-source-links-row">
+                            <a href="https://www.bdsmovement.net/BDS-Guide-Strategic-Campaigning" target="_blank" rel="noopener noreferrer" class="bds-inline-source-link">
+                                Stratejik Kampanya Rehberi <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://bdsturkiye.org/bds-haberler/tuketim-boykotu-neden-ve-nasil/" target="_blank" rel="noopener noreferrer" class="bds-inline-source-link">
+                                BDS Türkiye — Tüketim Boykotu <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- B - D - S Üç Sütun -->
+                <div class="grid grid-3 bds-pillars-grid">
+                    <article class="glass-card bds-pillar-card">
+                        <span class="bds-pillar-letter red">B</span>
+                        <h3>Boykot (Boycott)</h3>
+                        <p>
+                            İsrail’in apartheid rejimine, işgal ve insan hakları ihlallerine ortak olan İsrailli ve uluslararası şirketlere, ayrıca suça ortak akademik, kültürel ve sportif kurumlara verilen desteğin geri çekilmesidir.
+                        </p>
+                    </article>
+
+                    <article class="glass-card bds-pillar-card">
+                        <span class="bds-pillar-letter green">D</span>
+                        <h3>Yatırımların Geri Çekilmesi (Divestment)</h3>
+                        <p>
+                            Bankaların, belediyelerin, üniversitelerin, emeklilik fonlarının ve kurumsal yatırımcıların İsrail devletinden ve apartheid rejimini besleyen şirketlerden yatırımlarını çekmesi ve tedarik sözleşmelerinden dışlaması için baskı kurulmasıdır.
+                        </p>
+                    </article>
+
+                    <article class="glass-card bds-pillar-card">
+                        <span class="bds-pillar-letter gold">S</span>
+                        <h3>Yaptırımlar (Sanctions)</h3>
+                        <p>
+                            Devletlerin uluslararası hukuk yükümlülüklerini yerine getirerek İsrail’e iki yönlü askerî ve enerji ambargosu uygulaması, yasa dışı yerleşimlerle ticareti yasaklaması, serbest ticaret anlaşmalarını askıya alması ve uluslararası forumlarda hesap sorması talebidir.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Hareketin Üç Temel Hak Talebi -->
+                <div class="glass-panel bds-demands-box">
+                    <h3 class="bds-panel-heading"><i class="fa-solid fa-scale-balanced red-text" aria-hidden="true"></i> Hareketin Üç Temel Hak Talebi</h3>
+                    <p class="bds-demands-intro">
+                        BDS hareketi, İsrail uluslararası hukuka tam olarak uyuncaya ve aşağıdaki üç temel hakkı tanıyıncaya kadar barışçıl baskının sürdürülmesini talep eder:
+                    </p>
+                    <ol class="bds-demands-list">
+                        <li>
+                            <strong>İşgal ve sömürgeleştirmenin sona erdirilmesi:</strong>
+                            İsrail’in 1967’de işgal ettiği tüm Arap topraklarındaki (Batı Şeria, Doğu Kudüs, Gazze ve Suriye Golan Tepeleri) işgal ve sömürgeleştirmeye son vermesi ve yasa dışı ayrım duvarını yıkması.
+                        </li>
+                        <li>
+                            <strong>Tam eşitlik hakkının tanınması:</strong>
+                            İsrail sınırları içinde yaşayan Arap-Filistinli yurttaşların tüm temel haklarının ve tam eşitliklerinin yasal ve fiili olarak tanınması, apartheid rejiminin ilga edilmesi.
+                        </li>
+                        <li>
+                            <strong>Filistinli mültecilerin geri dönüş hakkı:</strong>
+                            Birleşmiş Milletler’in 194 sayılı kararı uyarınca, Filistinli mültecilerin yurtlarına ve mülklerine geri dönüş haklarına saygı gösterilmesi, bu hakkın korunması ve hayata geçirilmesi.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: BOYKOT LİSTESİ VE KAMPANYA HEDEFLERİ -->
+        <section class="section bds-anchor-target" id="boykot-listesi">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag red-tag"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> DOĞRULANMIŞ HEDEFLER</span>
+                    <h2 class="section-title">Boykot Listesi ve Kampanya Hedefleri</h2>
+                    <p class="section-subtitle">
+                        Aşağıdaki liste yalnızca BDS Movement (<code class="bds-code-tag">bdsmovement.net</code>) ve BDS Türkiye (<code class="bds-code-tag">bdsturkiye.org</code>) resmî kaynaklarında doğrulanan aktif kampanya hedeflerini içerir.
+                    </p>
+                </div>
+
+                <!-- Resmî Rehber Özeti + Eylül 2025 İnfografik -->
+                <div class="glass-panel bds-guide-showcase">
+                    <div class="bds-guide-showcase-text">
+                        <span class="bds-pill gold"><i class="fa-solid fa-file-shield" aria-hidden="true"></i> Resmî BDS Rehberi Referansı</span>
+                        <h3>Stratejik ve Odaklanmış Boykot İlkeleri</h3>
+                        <p>
+                            Uluslararası BDS hareketinin güncel kurumsal hedefleme rehberi (<em>Guide to BDS Boycott &amp; Pressure Corporate Priority Targeting</em>, yayın tarihi: 6 Aralık 2024; görsel hedef şeması güncellemesi: <strong>Eylül 2025</strong>) hedefleri tüketici boykotu, tabandan desteklenen boykotlar, baskı kampanyaları ve yatırımların geri çekilmesi başlıklarına ayırır.
+                        </p>
+                        <p>
+                            Sayfada yer alan eski PDF ekleri yerine güncel web sayfası ve Eylül 2025 grafiği esas alınmıştır. Kampanyası başarıyla sonuçlanan şirketler (ör. <strong>PUMA, Veolia, G4S, Eni, Dana Petroleum</strong>) güncel hedef listesinde tutulmaz; ilgili kazanımlar haber arşivinde yer alır.
+                        </p>
+                        <div class="bds-guide-meta-strip">
+                            <span><strong>Rehber tarihi:</strong> <span data-bds-guide-date>6 Aralık 2024 (Eylül 2025 görsel rehber güncellemesi)</span></span>
+                            <span><strong>Son kontrol tarihi:</strong> <strong data-bds-last-checked>10 Aralık 2026</strong></span>
+                        </div>
+                        <div class="bds-guide-cta-row">
+                            <a href="https://bdsmovement.net/Guide-to-BDS-Boycott" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                Resmî BDS Boykot Rehberini Aç <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://bdsturkiye.org/bds-haberler/tuketim-boykotu-neden-ve-nasil/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">
+                                BDS Türkiye Rehberi <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <figure class="bds-guide-infographic">
+                        <img
+                            src="assets/bds/bds-hedefli-boykot-rehberi-2025.png"
+                            alt="Eylül 2025 tarihli resmî BDS öncelikli boykot, baskı ve tabandan organik boykot hedefleri görsel rehberi"
+                            width="1600"
+                            height="900"
+                            loading="lazy"
+                            class="bds-contain-img"
+                        >
+                        <figcaption class="bds-media-credit">
+                            <span>Resmî BDS öncelikli hedefler şeması (Eylül 2025)</span>
+                            <a href="https://bdsmovement.net/Guide-to-BDS-Boycott" target="_blank" rel="noopener noreferrer">
+                                Kaynak: BDS Movement <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Arama ve Kategori Filtreleme Kontrolleri -->
+                <search class="bds-filter-controls" aria-label="Boykot hedefleri arama ve filtreleme">
+                    <div class="bds-search-wrap">
+                        <label for="bds-target-search" class="bds-search-label">Şirket veya kampanya adına göre ara</label>
+                        <div class="search-box bds-search-box">
+                            <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+                            <input
+                                type="search"
+                                id="bds-target-search"
+                                placeholder="Şirket veya kampanya adı yazın (Örn: Chevron, HP, Carrefour, Microsoft, Zorlu, Elbit)..."
+                                autocomplete="off"
+                            >
+                            <button type="button" id="bds-clear-search" class="bds-clear-btn" aria-label="Aramayı temizle" hidden>
+                                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="filter-bar bds-category-bar" id="bds-category-filters" role="group" aria-label="Kategori filtresi"></div>
+
+                    <p class="bds-results-status" id="bds-targets-status" aria-live="polite"></p>
+                </search>
+
+                <!-- Hedef Kartları (bds.js tarafından bds-data.js'ten doldurulur) -->
+                <div class="bds-targets-grid" id="bds-targets-grid"></div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: KAMPANYA ALANLARI -->
+        <section class="section bds-anchor-target dark-surface" id="kampanya-alanlari">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag gold-tag"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> ÇOK BOYUTLU MÜCADELE</span>
+                    <h2 class="section-title">BDS Kampanya Alanları</h2>
+                    <p class="section-subtitle">
+                        BDS yalnızca tüketim boykotu değildir; akademi, kültür, spor, finans, silah ticareti ve sendikal dayanışma alanlarında eşzamanlı yürütülen bir hak mücadelesidir.
+                    </p>
+                </div>
+
+                <div class="grid grid-3 bds-areas-grid" id="bds-campaign-areas-grid"></div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: ÖNE ÇIKAN BDS HABERİ VE HABER ARŞİVİ -->
+        <section class="section bds-anchor-target" id="bds-haberler">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag red-tag"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> HABERLER VE KAZANIMLAR</span>
+                    <h2 class="section-title">Öne Çıkan BDS Haberi ve Haber Arşivi</h2>
+                    <p class="section-subtitle">
+                        BDS Türkiye ve BDS Movement kaynaklarından doğrulanmış güncel gelişmeler, etki raporları ve tarihe göre korunan kazanım arşivi.
+                    </p>
+                </div>
+
+                <!-- İlk Öne Çıkan İçerik -->
+                <article class="glass-panel bds-featured-box" id="bds-featured-news"></article>
+
+                <!-- Tüm BDS Haberleri Arşivi -->
+                <div class="bds-archive-header">
+                    <div>
+                        <h3 class="bds-archive-title"><i class="fa-solid fa-box-archive gold-text" aria-hidden="true"></i> Tüm BDS Haberleri</h3>
+                        <p class="bds-archive-sub" id="bds-news-status" aria-live="polite"></p>
+                    </div>
+                    <div class="bds-news-filters" role="group" aria-label="Haber arşivi filtresi">
+                        <button type="button" class="filter-btn bds-news-filter-btn active" data-news-filter="all" aria-pressed="true">Tümü</button>
+                        <button type="button" class="filter-btn bds-news-filter-btn" data-news-filter="recent" aria-pressed="false">Güncel Haberler</button>
+                        <button type="button" class="filter-btn bds-news-filter-btn" data-news-filter="archive" aria-pressed="false">Kazanımlar ve Arşiv</button>
+                    </div>
+                </div>
+
+                <div class="bds-news-grid" id="bds-news-archive-grid"></div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: NASIL KATILABİLİRİM? -->
+        <section class="section bds-anchor-target dark-surface" id="nasil-katilabilirim">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag green-tag"><i class="fa-solid fa-hands-holding-circle" aria-hidden="true"></i> KOLEKTİF EYLEM</span>
+                    <h2 class="section-title">Nasıl Katılabilirim?</h2>
+                    <p class="section-subtitle">
+                        BDS Türkiye’nin tüketim boykotu rehberi ve BDS Movement’ın Stratejik Kampanya Kılavuzu ışığında gündelik yaşamda ve kurumlarda atabileceğiniz somut adımlar.
+                    </p>
+                </div>
+
+                <div class="grid grid-3 bds-join-grid" id="bds-join-grid"></div>
+
+                <!-- FÖP Ortak Eylem Çağrısına Bağlantı -->
+                <div class="glass-panel bds-fop-cta-box">
+                    <div class="bds-fop-cta-text">
+                        <span class="bds-pill red"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> FÖP İLE DAYANIŞMA</span>
+                        <h3>Filistin’e Özgürlük Platformu eylem ve stant çalışmalarına katılın</h3>
+                        <p>
+                            Türkiye’deki eylemler, bilgilendirme stantları, imza kampanyaları ve ortak dayanışma duyuruları için ana sayfadaki güncel çağrı bölümüne geçebilirsiniz.
+                        </p>
+                    </div>
+                    <div class="bds-fop-cta-actions">
+                        <a href="index.html#eylemler" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Eylem ve Stant Çağrılarına Git
+                        </a>
+                        <a href="index.html#kuresel-bds" class="btn btn-outline-light btn-lg">
+                            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Ana Sayfa BDS Bölümüne Dön
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top grid grid-4">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="brand-logo footer-logo" aria-label="Filistin'e Özgürlük Ana Sayfası">
+                        <svg viewBox="0 0 420 180" class="official-logo-svg" aria-hidden="true">
+                            <rect x="24" y="8" width="14" height="82" class="top-stripe" />
+                            <rect x="24" y="90" width="14" height="82" fill="#007A3D" />
+                            <polygon points="0,50 0,130 58,90" fill="#E4312B" />
+                            <text x="76" y="74" font-size="64" font-weight="800" class="logo-text">Filistin’e</text>
+                            <text x="76" y="152" font-size="64" font-weight="800" class="logo-text">Özgürlük</text>
+                        </svg>
+                    </a>
+                    <p class="footer-desc">
+                        Adalet, insan hakları ve evrensel özgürlük değerleri doğrultusunda Filistin halkının yanında duran bağımsız dayanışma ağı.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://x.com/_ozgurfilistin" target="_blank" rel="noopener noreferrer" title="X / Twitter" aria-label="Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/filistin.ozgurluk/?hl=tr" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@FilistineOzgurlukPlatformu" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">BDS Rehberi Bölümleri</h4>
+                    <ul class="footer-nav">
+                        <li><a href="#bds-nedir">BDS Nedir?</a></li>
+                        <li><a href="#boykot-listesi">Boykot Listesi ve Hedefler</a></li>
+                        <li><a href="#kampanya-alanlari">Kampanya Alanları</a></li>
+                        <li><a href="#bds-haberler">Öne Çıkan Haberler &amp; Arşiv</a></li>
+                        <li><a href="#nasil-katilabilirim">Nasıl Katılabilirim?</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resmî BDS Kaynakları</h4>
+                    <ul class="footer-nav">
+                        <li><a href="https://bdsmovement.net/" target="_blank" rel="noopener noreferrer">BDS Movement (Uluslararası)</a></li>
+                        <li><a href="https://bdsturkiye.org/" target="_blank" rel="noopener noreferrer">BDS Türkiye</a></li>
+                        <li><a href="https://bdsmovement.net/Guide-to-BDS-Boycott" target="_blank" rel="noopener noreferrer">Resmî BDS Boykot Rehberi</a></li>
+                        <li><a href="https://www.bdsmovement.net/BDS-Guide-Strategic-Campaigning" target="_blank" rel="noopener noreferrer">Stratejik Kampanya Kılavuzu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Site Bağlantıları</h4>
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="index.html#kuresel-bds">Ana Sayfa — Küresel BDS</a></li>
+                        <li><a href="index.html#kuresel-intifada">Küresel İntifada</a></li>
+                        <li><a href="index.html#vicdan-mahkemesi">Vicdan Mahkemesi</a></li>
+                        <li><a href="index.html#eylemler">Eylem &amp; Stantlar</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Filistin'e Özgürlük Platformu. Bu sayfa bilgilendirme amaçlıdır; BDS hareketinin resmî sitesi değildir.</p>
+                <div class="flag-bar">
+                    <span class="flag-stripe black"></span>
+                    <span class="flag-stripe white"></span>
+                    <span class="flag-stripe green"></span>
+                    <span class="flag-stripe red"></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Sayfa Başına Dön">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Ortak BDS Verisi ve Görünüm Modülü -->
+    <script src="bds-data.js"></script>
+    <script src="bds.js"></script>
+</body>
+</html>
